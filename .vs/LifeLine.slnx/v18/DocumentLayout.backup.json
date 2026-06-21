@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|c:\\users\\noor-ul-ameen\\source\\repos\\lifeline\\lifeline\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|solutionrelative:lifeline\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|c:\\users\\noor-ul-ameen\\source\\repos\\lifeline\\lifeline\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|solutionrelative:lifeline\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|c:\\users\\noor-ul-ameen\\source\\repos\\lifeline\\lifeline\\views\\donor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|solutionrelative:lifeline\\views\\donor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|c:\\users\\noor-ul-ameen\\source\\repos\\lifeline\\lifeline\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|solutionrelative:lifeline\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|c:\\users\\noor-ul-ameen\\source\\repos\\lifeline\\lifeline\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|solutionrelative:lifeline\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|c:\\users\\noor-ul-ameen\\source\\repos\\lifeline\\lifeline\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|solutionrelative:lifeline\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|c:\\users\\noor-ul-ameen\\source\\repos\\lifeline\\lifeline\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|solutionrelative:lifeline\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|c:\\users\\noor-ul-ameen\\source\\repos\\lifeline\\lifeline\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB121AA-88C4-4552-8244-F9F36A2D80AE}|LifeLine\\LifeLine.csproj|solutionrelative:lifeline\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Donor\\Details.cshtml",
+              "RelativeDocumentMoniker": "LifeLine\\Views\\Donor\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Donor\\Details.cshtml",
+              "RelativeToolTip": "LifeLine\\Views\\Donor\\Details.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T16:41:00.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LifeLine\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LifeLine\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBIAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T16:40:29.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "LifeLine\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "LifeLine\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T16:40:25.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Web.config",
+              "RelativeDocumentMoniker": "LifeLine\\Web.config",
+              "ToolTip": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Web.config",
+              "RelativeToolTip": "LifeLine\\Web.config",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-21T15:48:53.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LifeLine\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LifeLine\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T15:48:49.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "LifeLine\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "LifeLine\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T15:48:48.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Donor.cs",
+              "DocumentMoniker": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Models\\Donor.cs",
+              "RelativeDocumentMoniker": "LifeLine\\Models\\Donor.cs",
+              "ToolTip": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Models\\Donor.cs",
+              "RelativeToolTip": "LifeLine\\Models\\Donor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T15:48:35.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "LifeLine\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\Noor-ul-Ameen\\source\\repos\\LifeLine\\LifeLine\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "LifeLine\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T15:48:30.532Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
