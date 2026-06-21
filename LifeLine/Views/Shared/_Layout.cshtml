@@ -1,0 +1,81 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewBag.Title - LifeLine Pakistan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/Content/site.css" />
+    @RenderSection("Styles", required: false)
+</head>
+<body>
+
+    <nav id="mainNav">
+        <div class="nav-inner">
+            <a class="nav-brand" href="@Url.Action("Index", "Home")">
+                <div class="brand-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C12 2 5 10.5 5 15a7 7 0 0014 0C19 10.5 12 2 12 2z" fill="white" /></svg>
+                </div>
+                <div class="brand-text"><strong>LifeLine</strong><span>Pakistan</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="@Url.Action("Index", "Home")">Home</a></li>
+                <li><a href="@Url.Action("About", "Home")">About</a></li>
+                <li><a href="@Url.Action("Index", "Donor")">Find Donors</a></li>
+                <li><a href="@Url.Action("Index", "Emergency")">Request Blood</a></li>
+                <li><a href="@Url.Action("Index", "Drive")">Drives</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="@Url.Action("Register", "Donor")" class="btn-donate">Become a Donor</a>
+            </div>
+        </div>
+    </nav>
+
+    @RenderBody()
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand"><span class="dot"></span> LifeLine Pakistan</div>
+                    <p>A voluntary blood donation network connecting donors and patients across all provinces of Pakistan.</p>
+                </div>
+                <div>
+                    <h6>Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="@Url.Action("Index", "Donor")">Find Donor</a></li>
+                        <li><a href="@Url.Action("Register", "Donor")">Register</a></li>
+                        <li><a href="@Url.Action("Index", "Drive")">Blood Drives</a></li>
+                        <li><a href="@Url.Action("Index", "Emergency")">Emergency</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6>Eligibility</h6>
+                    <ul class="footer-links footer-eligibility">
+                        <li>Age 18–60 years</li>
+                        <li>Weight above 50 kg</li>
+                        <li>Hb ≥ 12.5 g/dL</li>
+                        <li>3 months since last donation</li>
+                    </ul>
+                </div>
+                <div>
+                    <h6>Emergency Helpline</h6>
+                    <p style="color:var(--red);font-size:22px;font-weight:700;margin-bottom:6px">0800-BLOOD</p>
+                    <a href="@Url.Action("Index", "Emergency")" class="btn-donate" style="display:inline-flex">Get Help Now</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2024 LifeLine Pakistan</span>
+                <span>Web Engineering Project – ASP.NET MVC</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/Scripts/site.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
