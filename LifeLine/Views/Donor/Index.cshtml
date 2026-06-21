@@ -1,0 +1,82 @@
+@model System.Collections.Generic.List<LifeLine.Models.Donor>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Find Donors";
+}
+
+<div class="page-hero">
+    <div class="page-hero-inner">
+        <div class="section-label">Search Network</div>
+        <h1>Find a Donor</h1>
+        <p>Search our network of verified voluntary blood donors across Pakistan</p>
+    </div>
+</div>
+
+<div class="filter-bar">
+    <div class="filter-inner">
+        @using (Html.BeginForm("Index", "Donor", FormMethod.Get))
+        {
+            <div class="filter-group">
+                <label>Blood Group</label>
+                @Html.DropDownList("bloodGroup",
+                         new SelectList(ViewBag.BloodGroups),
+                         "All Groups",
+                         new { @class = "" })
+            </div>
+            <div class="filter-group">
+                <label>City</label>
+                @Html.DropDownList("city",
+                         new SelectList(ViewBag.Cities),
+                         "All Cities",
+                         new { @class = "" })
+            </div>
+            <label class="filter-check">
+                @Html.CheckBox("availableOnly", (bool)ViewBag.AvailableOnly) Available Only
+            </label>
+            <button type="submit" class="search-btn">Search</button>
+        }
+    </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:32px 40px">
+    <h5 style="margin-bottom:16px">Showing @Model.Count donor(s)</h5>
+
+    <div style="display:flex;flex-direction:column;gap:10px">
+        @foreach (var d in Model)
+        {
+            <div class="donor-card">
+                <div class="donor-av">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
+                </div>
+                <div style="flex:1">
+                    <p class="donor-name">@d.FullName</p>
+                    <p class="donor-meta">
+                        @d.City &nbsp;&middot;&nbsp;
+                        Last donated: @(d.LastDonated.HasValue ? d.LastDonated.Value.ToString("dd MMM yyyy") : "First-time donor")
+                        &nbsp;&middot;&nbsp; @d.TotalDonations donations
+                    </p>
+                </div>
+                <span class="bg-tag">@d.BloodGroup</span>
+                <span class="avail-tag @(d.IsAvailable ? "avail-yes" : "avail-no")">
+                    @(d.IsAvailable ? "Available" : "Busy")
+                </span>
+                @if (d.IsAvailable)
+                {
+                    <a href="tel:@d.Phone" class="contact-btn">Call Donor</a>
+                }
+                else
+                {
+                    <button disabled style="background:var(--gray-100);border:none;padding:7px 14px;border-radius:6px;font-size:12px;color:var(--gray-400)">Unavailable</button>
+                }
+            </div>
+        }
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div style="text-align:center;padding:60px 0;color:var(--gray-400)">
+            No donors found. Try a different search, or
+            <a href="@Url.Action("Index", "Emergency")" style="color:var(--red)">post an emergency request</a>.
+        </div>
+    }
+</div>

@@ -1,0 +1,24 @@
+@model LifeLine.Models.Donor
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Donor Details";
+}
+
+<div class="page-hero">
+    <div class="page-hero-inner">
+        <h1>@Model.FullName</h1>
+        <p>Donor ID #@Model.DonorID</p>
+    </div>
+</div>
+
+<div style="max-width:600px;margin:0 auto;padding:40px">
+    <div class="form-card">
+        <div class="form-card-bd">
+            <p><strong>Blood Group:</strong> @Model.BloodGroup</p>
+            <p><strong>City:</strong> @Model.City, @Model.Area</p>
+            <p><strong>Phone:</strong> @Model.Phone</p>
+            <p><strong>Total Donations:</strong> @Model.TotalDonations</p>
+            <p><strong>Status:</strong> @(Model.IsAvailable ? "Available" : "Currently Unavailable")</p>
+        </div>
+    </div>
+</div>
