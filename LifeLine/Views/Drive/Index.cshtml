@@ -1,0 +1,77 @@
+@model System.Collections.Generic.List<LifeLine.Models.Drive>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Blood Drives";
+}
+
+<div class="page-hero">
+    <div class="page-hero-inner">
+        <div class="section-label">Events</div>
+        <h1>Blood Donation Drives</h1>
+        <p>Upcoming voluntary blood donation camps across Pakistan</p>
+    </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:40px">
+
+    @using (Html.BeginForm("Index", "Drive", FormMethod.Get))
+    {
+        <div style="margin-bottom:24px;display:flex;gap:8px;align-items:center">
+            <label style="font-size:13px;font-weight:600;color:var(--gray-600)">Filter by city:</label>
+            @Html.DropDownList("city", new SelectList(ViewBag.Cities), "All Cities",
+                new { onchange = "this.form.submit()" })
+        </div>
+    }
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px">
+        @foreach (var d in Model)
+        {
+            <div class="drive-card">
+                <div class="drive-card-top">
+                    <div class="drive-date-box">
+                        <div class="drive-day">@d.DriveDate.Day</div>
+                        <div class="drive-month">@d.DriveDate.ToString("MMM").ToUpper()</div>
+                    </div>
+                    <div>
+                        <div class="drive-title">@d.Title</div>
+                        <div class="drive-city">@d.City</div>
+                    </div>
+                </div>
+                <div class="drive-card-bd">
+                    <div class="drive-meta">@d.Venue</div>
+                    <div class="drive-meta">@d.DriveTime</div>
+                    <div class="drive-meta" style="font-weight:600;color:var(--gray-800)">By @d.Organizer</div>
+                    <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--gray-400);margin-top:10px">
+                        <span>Registrations</span>
+                        <span style="font-weight:700;color:var(--red)">@d.RegisteredCount / @d.TargetUnits</span>
+                    </div>
+                    <div class="progress-bar-wrap">
+                        <div class="progress-bar-fill" style="width:@(d.RegisteredCount * 100 / d.TargetUnits)%"></div>
+                    </div>
+                    <button class="register-drive-btn" onclick="registerDrive(@d.DriveID, this)">
+                        Register for Drive 
+                    </button>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function registerDrive(id, btn) {
+            fetch('@Url.Action("RegisterForDrive", "Drive")', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: 'id=' + id
+            }).then(function (r) { return r.json(); })
+              .then(function (data) {
+                  if (data.success) {
+                      btn.textContent = '✓ Registered!';
+                      btn.classList.add('registered-btn');
+                      btn.disabled = true;
+                  }
+              });
+        }
+    </script>
+}
