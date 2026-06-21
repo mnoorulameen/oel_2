@@ -1,0 +1,130 @@
+﻿@model LifeLine.Controllers.HomeStats
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Home";
+}
+
+<section class="hero">
+    <div class="hero-inner">
+        <div class="hero-left">
+            <div class="hero-badge">Pakistan's Blood Network</div>
+            <h1 class="hero-title">Donate Blood.<br /><span class="red">Save a Life.</span></h1>
+            <p class="hero-sub">
+                LifeLine Pakistan connects voluntary blood donors with
+                patients and hospitals across Karachi, Lahore, Islamabad,
+                Peshawar, Quetta and beyond &mdash; in real time.
+            </p>
+            <div class="hero-cta">
+                <a href="@Url.Action("Register", "Donor")" class="btn-primary-red">Become a Donor &nbsp;&rarr;</a>
+                <a href="@Url.Action("Index", "Donor")" class="btn-secondary">Find Donors</a>
+            </div>
+            <div class="blood-group-pills">
+                <span>Quick search:</span>
+                @foreach (var bg in new[] { "A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-" })
+                {
+                    <a href="@Url.Action("Index", "Donor", new { bloodGroup = bg })" class="bg-pill">@bg</a>
+                }
+            </div>
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="stat-float-card">
+                <div class="stat-float-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C12 2 5 10.5 5 15a7 7 0 0014 0C19 10.5 12 2 12 2z" /></svg>
+                </div>
+                <div>
+                    <div class="stat-float-num">@Model.TotalDonors.ToString("N0")</div>
+                    <div class="stat-float-label">Registered voluntary donors</div>
+                </div>
+            </div>
+
+            <div class="blood-type-visual">
+                <h6>Blood Group Availability</h6>
+                <div class="blood-circles">
+                    @foreach (var stat in Model.BloodGroupStats)
+                    {
+                        <div class="blood-circle">
+                            @stat.BloodGroup
+                            <div class="compat-mini">@stat.Percentage%</div>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <div class="province-bar-card">
+                <h6>Donors by Province</h6>
+                @{
+                    var maxProvince = Model.ProvinceStats.Any() ? Model.ProvinceStats.Max(p => p.DonorCount) : 1;
+                    if (maxProvince == 0) { maxProvince = 1; }
+                }
+                @foreach (var p in Model.ProvinceStats.Take(4))
+                {
+                    var pct = (int)((double)p.DonorCount * 100 / maxProvince);
+                    <div class="prov-row">
+                        <div class="prov-name">@p.Province</div>
+                        <div class="prov-bar-bg"><div class="prov-bar" style="width:@(pct)%"></div></div>
+                        <div class="prov-count">@p.DonorCount</div>
+                    </div>
+                }
+                @if (!Model.ProvinceStats.Any())
+                {
+                    <p style="font-size:12px;color:var(--gray-400)">No donor data yet.</p>
+                }
+            </div>
+
+            <div class="stat-float-card">
+                <div class="stat-float-icon" style="background:#01411C">
+                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" /></svg>
+                </div>
+                <div>
+                    <div class="stat-float-num">1 in 3</div>
+                    <div class="stat-float-label">people will need blood in their lifetime</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="section-full" style="background:var(--gray-50);padding:60px 0">
+    <div class="section-inner">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:30px;flex-wrap:wrap">
+            <div>
+                <div class="section-label">Events</div>
+                <h2 class="section-title" style="margin-bottom:0">Upcoming Blood Drives</h2>
+            </div>
+            <a href="@Url.Action("Index", "Drive")" style="color:var(--red);font-weight:600;text-decoration:none">View All &rarr;</a>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px">
+            @foreach (var d in Model.UpcomingDrives)
+            {
+                <div class="drive-card">
+                    <div class="drive-card-top">
+                        <div class="drive-date-box">
+                            <div class="drive-day">@d.DriveDate.Day</div>
+                            <div class="drive-month">@d.DriveDate.ToString("MMM").ToUpper()</div>
+                        </div>
+                        <div>
+                            <div class="drive-title">@d.Title</div>
+                            <div class="drive-city">@d.City</div>
+                        </div>
+                    </div>
+                    <div class="drive-card-bd">
+                        <div class="drive-meta">@d.Venue</div>
+                        <div class="drive-meta">@d.DriveTime</div>
+                        <div style="font-size:11px;color:var(--gray-400);margin-top:10px">
+                            @d.RegisteredCount / @d.TargetUnits registered
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<div class="cta-strip">
+    <h2>Ready to Save a Life?</h2>
+    <p>Join @Model.TotalDonors.ToString("N0") donors across Pakistan. Takes 30 minutes. Costs nothing.</p>
+    <a href="@Url.Action("Register", "Donor")" class="btn-primary-red" style="font-size:16px;padding:16px 36px;display:inline-flex">Register Now &rarr;</a>
+</div>
